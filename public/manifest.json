@@ -1,0 +1,22 @@
+{
+  "name": "Sharan Kumar - Full Stack Developer",
+  "short_name": "Sharan Kumar",
+  "description": "Full Stack Developer Portfolio - Building modern, scalable web applications",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000011",
+  "theme_color": "#00F5FF",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
